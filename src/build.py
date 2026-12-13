@@ -55,12 +55,12 @@ def footer():
 
 APPS = (("Wille's Journal", "Log every trade. See what works.", "windows · mac"),
         ("Wille's Desktop", "Widgets and taskbar tweaks.", "windows"),
-        ("PromptForge", "A terminal set up with checkboxes.", "windows"))
+        ("Wille's Capture", "Record, replay and cut clips.", "windows"))
 files = {"banner.svg": header(), "footer.svg": footer(),
          "title-work.svg": title("shipped", "live, download if you want"),
          "title-stack.svg": title("tools", "what i use"),
          "title-activity.svg": title("activity", "commits")}
-for i, (key, app) in enumerate(zip(("journal", "desktop", "promptforge"), APPS)):
+for i, (key, app) in enumerate(zip(("journal", "desktop", "capture"), APPS)):
     files[f"card-{key}.svg"] = card(i, *app)
 for n, s in files.items():
     (OUT / n).write_text(s, encoding="utf-8")

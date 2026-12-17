@@ -18,7 +18,7 @@
 <img src="assets/title-stack.svg?v=8" width="100%" alt="Tools" />
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=js,ts,react,nextjs,nodejs,electron,supabase,firebase,python,html,css,git,github,vscode&theme=dark&perline=15" alt="stack" />
+  <img src="https://skillicons.dev/icons?i=js,ts,react,nextjs,nodejs,electron,rust,supabase,firebase,python,html,css,git,github,vscode&theme=dark&perline=15" alt="stack" />
 </p>
 
 <img src="assets/title-activity.svg?v=8" width="100%" alt="Activity" />
